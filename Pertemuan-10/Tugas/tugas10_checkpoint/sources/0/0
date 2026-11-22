@@ -1,0 +1,5 @@
+v1
+{"path":"file:///home/krock/praktikum-bigdata/src/praktikum_bigdata/Pertemuan-10/Tugas/tugas10_stream/batch_1.csv","timestamp":1795330348550,"batchId":0}
+{"path":"file:///home/krock/praktikum-bigdata/src/praktikum_bigdata/Pertemuan-10/Tugas/tugas10_stream/batch_2.csv","timestamp":1795330413045,"batchId":0}
+{"path":"file:///home/krock/praktikum-bigdata/src/praktikum_bigdata/Pertemuan-10/Tugas/tugas10_stream/batch_3.csv","timestamp":1795330432067,"batchId":0}
+{"path":"file:///home/krock/praktikum-bigdata/src/praktikum_bigdata/Pertemuan-10/Tugas/tugas10_stream/batch_4.csv","timestamp":1795330450581,"batchId":0}

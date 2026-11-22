@@ -1,0 +1,5 @@
+v1
+{"path":"file:///home/krock/praktikum-bigdata/src/praktikum_bigdata/Pertemuan-10/Tugas/tugas10_output/part-00000-a15e3a3b-7ebf-41bf-bef2-8b10eb5e2f98-c000.snappy.parquet","size":1891,"isDir":false,"modificationTime":1795330457268,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///home/krock/praktikum-bigdata/src/praktikum_bigdata/Pertemuan-10/Tugas/tugas10_output/part-00001-0d2a77d0-e348-47f3-ba51-1c9fdbde34fa-c000.snappy.parquet","size":1876,"isDir":false,"modificationTime":1795330457269,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///home/krock/praktikum-bigdata/src/praktikum_bigdata/Pertemuan-10/Tugas/tugas10_output/part-00002-a5684eab-d813-47fa-a05a-54b2c56b6873-c000.snappy.parquet","size":1815,"isDir":false,"modificationTime":1795330457268,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///home/krock/praktikum-bigdata/src/praktikum_bigdata/Pertemuan-10/Tugas/tugas10_output/part-00003-9399d15a-0e73-4fed-bcf3-f64e8e0fb8c4-c000.snappy.parquet","size":1824,"isDir":false,"modificationTime":1795330457268,"blockReplication":1,"blockSize":33554432,"action":"add"}
